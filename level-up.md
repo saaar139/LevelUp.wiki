@@ -1,1 +1,1 @@
-![Use Case diagram](https://github.com/saaar139/LevelUp/issues/2#issue-2300205030)
+https://github.com/saaar139/LevelUp/issues/2

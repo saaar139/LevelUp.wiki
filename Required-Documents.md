@@ -21,7 +21,8 @@
 3. Multi-Language Support: To cater to diverse school environments, the app should support multiple languages.
 		
 4. Scalability: The application should be ready to deal with so many users at least 60 students at once as they mentioned (shah2range) and not crash while having them on the server.
+1. Customer Support: Provide robust support channels (like FAQs, live chat, email support) to help users with technical or usage-related queries.
 
-5.Customer Support: Provide robust support channels (like FAQs, live chat, email support) to help users with technical or usage-related queries.
+
 
 

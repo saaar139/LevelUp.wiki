@@ -9,7 +9,7 @@
 - Document functional and non-functional requirements.
 
 
-### 2. Design and Architecture (1 weeks)
+### 2. Design and Architecture (1 week)
 
 - Create UML diagrams (use case, class, sequence diagrams).
 - Design data flow and interaction between components.

@@ -29,7 +29,7 @@
 - Develop game analysis and review functionalities.
 - Integrate game functionality with user interface.
 
-### 5. Database Setup and Integration (1 week)
+### 5. Database Setup and Integration (2 week)
 
 - Design database schema to support all use cases.
 - Set up cloud-based SQL database.

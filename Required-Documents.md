@@ -19,13 +19,9 @@
 2. Accessibility: The app should comply with accessibility standards (e.g., WCAG)  to accommodate users with disabilities, including those with visual, auditory, and motor impairments.
 	
 3. Multi-Language Support: To cater to diverse school environments, the app should support multiple languages.
-
-4. Performance: The application should be responsive, especially during online games, and have a fast response time.
 		
-5. Scalability: The application should be ready to deal with so many users at least 60 students at once as they mentioned (shah2range) and not crash while having them on the server.
-	
-6. Security: Users' data must stay secured and stored safely, communication between the client and server should be encrypted, and the also the communication between two players during the game.
+4. Scalability: The application should be ready to deal with so many users at least 60 students at once as they mentioned (shah2range) and not crash while having them on the server.
 
-7. Compatibility: The applications should be compatible and could be used on all type of devices.
+5.Customer Support: Provide robust support channels (like FAQs, live chat, email support) to help users with technical or usage-related queries.
 
 

@@ -28,6 +28,7 @@
 - Implement matchmaking algorithm for online play.
 - Develop game analysis and review functionalities.
 - Integrate game functionality with user interface.
+- Implement the educational content , Users should be able to access the explanation of chess rules .
 
 ### 5. Database Setup and Integration (2 week)
 

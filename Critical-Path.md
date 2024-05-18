@@ -50,8 +50,6 @@
 
 - Develop test plans and test cases for all functionalities.
 - Perform unit testing for individual components.
-- Conduct integration testing to ensure seamless interaction between components.
-- Execute user acceptance testing (UAT) with stakeholders.
 - Perform security and performance testing.
 - Fix bugs and iterate based on feedback.
 

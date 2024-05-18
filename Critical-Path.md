@@ -11,7 +11,7 @@
 
 ### 2. Design and Architecture (1 week)
 
-- Create UML diagrams (use case, class, sequence diagrams).
+- Create UML diagrams (use cases).
 - Design data flow and interaction between components.
 
 

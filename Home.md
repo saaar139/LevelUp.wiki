@@ -8,4 +8,3 @@
 
 ● Khader Yaghmour .
 
-● Majd Abdo .

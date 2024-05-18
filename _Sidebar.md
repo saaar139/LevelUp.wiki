@@ -1,1 +1,0 @@
-![critical path](https://github.com/saaar139/LevelUp/issues/3#issuecomment-2118878433)

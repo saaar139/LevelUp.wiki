@@ -1,4 +1,4 @@
-## Sign Up Use Case
+## Sign Up 
 
 | **Use Case**        | **Sign Up** |
 |---------------------|-------------|
@@ -10,7 +10,7 @@
 | **Exception Flows** | **E1: User fails to receive the verification email.** <br> 1. The user can request the system to resend the verification email. <br><br> **E2: User enters invalid data (e.g., invalid email format, weak password).** <br> 1. The system displays an error message specifying the invalid input. <br> 2. The user corrects the input and resubmits the form. |
 | **Post Conditions** | 1. The user's email is verified. <br> 2. A new user account is created in the system. <br> 3. The user is logged in and directed to the main page of the application. |
 
-## Log In Use Case
+## Log In 
 
 | **Use Case**        | **Log In** |
 |---------------------|-------------|
@@ -23,7 +23,7 @@
 | **Post Conditions** | 1. The user is logged into their account. <br> 2. The user is directed to the main page of the application. |
 
 
-## Play Use Case
+## Play 
 
 | **Use Case**        | **Play Game** |
 |---------------------|-------------|
@@ -36,7 +36,7 @@
 | **Post Conditions** | 1. The chess game starts in the selected mode. <br> 2. The game progresses until completion or user exits. |
 
 
-## Access Tutorials Use Case
+## Access Tutorials 
 
 | **Use Case**        | **Access Tutorials** |
 |---------------------|-------------|
@@ -49,7 +49,7 @@
 | **Post Conditions** | 1. The user views the selected tutorial. <br> 2. The user's progress is tracked and saved. |
 
 
-## View Game Analysis Use Case
+## View Game Analysis 
 
 | **Use Case**        | **View Game Analysis** |
 |---------------------|-------------|
@@ -62,7 +62,7 @@
 | **Post Conditions** | 1. The user views the detailed analysis of the selected game. <br> 2. The user's understanding of the game is enhanced through the provided insights. <br> 3. Any saved or exported analysis is stored for future reference. |
 
 
-## Accesses Player Mangment  Use Case
+## Accesses Player Mangment  
 
 | **Use Case**        | **Manage Players** |
 |---------------------|-------------|

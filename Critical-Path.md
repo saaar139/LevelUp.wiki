@@ -30,7 +30,7 @@
 - Integrate game functionality with user interface.
 - Implement the educational content , Users should be able to access the explanation of chess rules .
 
-### 5. Database Setup and Integration (2 week)
+### 5. Database Setup and Integration (2 weeks)
 
 - Design database schema to support all use cases.
 - Set up cloud-based SQL database.

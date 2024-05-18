@@ -1,4 +1,4 @@
-# Welcome to the Azrielli College Student Association Website!
+
 ### Created by:
 ● Sara Summrein .
 

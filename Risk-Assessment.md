@@ -2,7 +2,7 @@
 
 | #  | Risk Type           | Risk                                          | Severity (1-3) | Probability (1-3) | Response / Prevention Program                                                                                      |
 |----|---------------------|-----------------------------------------------|----------------|-------------------|-------------------------------------------------------------------------------------------------------------------|
-| 1  | Usability           | Complicated user interface or navigation      | 2              | 3                 | Test the interface with users, collect feedback, and make it easier to use. Provide clear instructions. |
+| 1  | Usability           | Complicated user interface or navigation      | 2              | 3                 | Test the interface with users, collect feedback, and make it easier to use. |
 | 2  | Performance         | App runs slowly or has responsiveness issues  | 2              | 3                 | Optimize the code, test app performance, and keep an eye on performance metrics. |
 | 3  | Technical           | Issues with third-party library compatibility | 3              | 2                 | Test third-party libraries for compatibility, keep them updated, and have backup options if issues arise. |
 | 4  | Technical           | Software bugs                                 | 2              | 3                 | Implement a testing strategy, including unit tests, integration tests, and system tests. |
